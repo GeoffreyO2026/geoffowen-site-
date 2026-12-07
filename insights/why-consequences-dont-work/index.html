@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Consequences Don&rsquo;t Work: Prescott on Pain and Pleasure — Geoff Owen</title>
+<meta name="description" content="James Prescott found that the greatest damage to a child isn’t pain, it’s the absence of pleasure. Geoff Owen on why consequences, time outs and punishment don’t land.">
+<link rel="canonical" href="https://geoffreyowen.com/insights/why-consequences-dont-work/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --gold: #B8972A; --gold-light: #D4AF45; --black: #0a0a0a; --near-black: #111111; --dark: #1a1a1a; --white: #ffffff; --border: rgba(184,151,42,0.25); --nav-h: 70px; --bar-h: 46px; }
+html { scroll-behavior: auto; }
+html, body { background: #0a0a0a; }
+body { color: var(--white); font-family: 'Montserrat', sans-serif; font-weight: 400; }
+.site-nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: var(--black); height: var(--nav-h); display: flex; align-items: center; padding: 0 2.5rem; border-bottom: 1px solid var(--border); }
+.nav-logo { text-decoration: none; white-space: nowrap; margin-right: auto; font-family: 'Montserrat', sans-serif; font-size: 0.95rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; }
+.nav-logo .g { color: var(--gold); } .nav-logo .o { color: var(--white); }
+.nav-links { display: flex; align-items: center; list-style: none; height: var(--nav-h); }
+.nav-links > li { position: relative; height: var(--nav-h); display: flex; align-items: center; }
+.nav-links > li > a { display: flex; align-items: center; height: var(--nav-h); padding: 0 0.9rem; font-size: 0.62rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.8); text-decoration: none; white-space: nowrap; transition: color 0.2s; }
+.nav-links > li > a:hover { color: var(--white); }
+.nav-links > li.has-dropdown > a::after { content: ''; display: inline-block; width: 5px; height: 5px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); margin-left: 4px; flex-shrink: 0; }
+.dropdown { display: none; position: absolute; top: calc(100% + 4px); left: 0; background: var(--dark); border: 1px solid var(--border); min-width: 220px; z-index: 1001; }
+.dropdown.open { display: block; }
+.dropdown a { display: block; padding: 0.85rem 1.25rem; font-size: 0.62rem; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase; color: rgba(255,255,255,0.7); text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.05); transition: color 0.2s, background 0.2s; }
+.dropdown a:last-child { border-bottom: none; }
+.dropdown a:hover { color: var(--gold-light); background: rgba(184,151,42,0.06); }
+.nav-cta { display: inline-flex; align-items: center; height: 32px; padding: 0 1rem; margin-left: 1rem; align-self: center; font-size: 0.62rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); text-decoration: none; border: 1.5px solid var(--gold); white-space: nowrap; transition: background 0.2s, color 0.2s; }
+.nav-cta:hover { background: var(--gold); color: var(--black); }
+.ann-bar { position: fixed; top: var(--nav-h); left: 0; right: 0; z-index: 999; background: #1a1600; height: var(--bar-h); display: flex; align-items: center; justify-content: center; border-bottom: 1px solid var(--border); font-size: 0.7rem; letter-spacing: 0.08em; color: rgba(255,255,255,0.75); gap: 0.5rem; padding: 0 2rem; }
+.ann-bar a { color: var(--gold); text-decoration: none; font-weight: 500; transition: color 0.2s; }
+.ann-bar a:hover { color: var(--white); }
+.article-hero { padding: 5rem 3rem 3rem; max-width: 800px; margin: 0 auto; }
+.article-tag { display: block; font-size: 0.6rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.25rem; font-weight: 500; }
+h1 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2.4rem, 5vw, 3.8rem); line-height: 1.2; color: var(--white); margin-bottom: 2rem; }
+.divider { width: 40px; height: 1px; background: var(--gold); opacity: 0.5; margin-bottom: 3rem; }
+.article-body { max-width: 680px; margin: 0 auto; padding: 0 3rem 5rem; }
+.back-link { display: inline-block; font-size: 0.78rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.5); text-decoration: none; margin-bottom: 3rem; transition: color 0.2s; }
+.back-link:hover { color: var(--gold); }
+.article-body p { font-size: 1rem; line-height: 1.95; color: rgba(255,255,255,0.82); margin-bottom: 1.5rem; }
+.section-marker { display: block; font-size: 0.6rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); margin: 3rem 0 1.5rem; font-weight: 500; opacity: 0.8; }
+.pull-quote { border-left: 3px solid var(--gold); padding: 1.5rem 2rem; margin: 2.5rem 0; background: rgba(184,151,42,0.04); }
+.pull-quote p { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-style: italic; color: var(--gold-light); line-height: 1.7; margin: 0; }
+.article-cta { border: 1.5px solid var(--border); background: rgba(255,255,255,0.02); padding: 3rem; margin-top: 4rem; }
+.article-cta h2 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.8rem; color: var(--white); margin-bottom: 1rem; line-height: 1.3; }
+.article-cta p { font-size: 0.95rem; color: rgba(255,255,255,0.65); margin-bottom: 1.5rem; }
+.btn { display: inline-block; border: 1.5px solid var(--gold); color: var(--gold); font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; padding: 0.9rem 2rem; text-decoration: none; font-family: 'Montserrat', sans-serif; font-weight: 500; transition: background 0.2s, color 0.2s; }
+.btn:hover { background: var(--gold); color: var(--black); }
+footer { background: var(--black); padding: 4rem 3rem; text-align: center; border-top: 1.5px solid var(--border); }
+.footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; display: block; }
+footer p { font-size: 0.9rem; color: rgba(255,255,255,0.75); margin-bottom: 0.5rem; }
+footer a { color: rgba(255,255,255,0.75); text-decoration: none; transition: color 0.2s; }
+footer a:hover { color: var(--gold); }
+.footer-tagline { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.1rem; color: var(--gold); margin: 0.75rem 0 1rem; }
+.copyright { font-size: 0.8rem; color: rgba(255,255,255,0.35); margin-top: 2rem; }
+@media (max-width: 768px) { .article-hero { padding: 3rem 1.5rem 2rem; } .article-body { padding: 0 1.5rem 4rem; } .article-cta { padding: 2rem 1.5rem; } footer { padding: 3rem 1.5rem; } }
+
+/* HAMBURGER — mobile only */
+.hamburger { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 32px; height: 32px; cursor: pointer; background: transparent; border: none; padding: 0; margin-left: 1rem; }
+.hamburger span { display: block; width: 22px; height: 1.5px; background: var(--white, #ffffff); transition: all 0.25s ease; }
+.hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+.mobile-menu { display: none; position: fixed; top: 70px; left: 0; right: 0; bottom: 0; background: #0a0a0a; z-index: 998; flex-direction: column; padding: 2rem 2rem; overflow-y: auto; border-top: 1.5px solid rgba(184,151,42,0.4); }
+.mobile-menu.open { display: flex; }
+.mobile-menu a { display: block; font-family: 'Montserrat', sans-serif; font-size: 0.9rem; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.8); text-decoration: none; padding: 1rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); transition: color 0.2s; }
+.mobile-menu a:hover { color: #B8972A; }
+.mobile-menu a.mobile-cta { color: #B8972A; border: 1.5px solid #B8972A; text-align: center; padding: 1rem; margin-top: 1.5rem; border-bottom: 1.5px solid #B8972A; }
+.mobile-menu a.mobile-cta:hover { background: #B8972A; color: #0a0a0a; }
+@media (max-width: 768px) {
+  .nav-links { display: none !important; }
+  .hamburger { display: flex; }
+}
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Consequences Don’t Work. A Brain Scientist Showed Why, Fifty Years Ago.", "description": "James Prescott found that the greatest damage to a child isn’t pain, it’s the absence of pleasure. Geoff Owen on why consequences, time outs and punishment don’t land.", "url": "https://geoffreyowen.com/insights/why-consequences-dont-work/", "mainEntityOfPage": "https://geoffreyowen.com/insights/why-consequences-dont-work/", "inLanguage": "en-GB", "author": {"@type": "Person", "@id": "https://geoffreyowen.com/#geoff", "name": "Geoff Owen", "url": "https://geoffreyowen.com/"}, "publisher": {"@type": "Person", "@id": "https://geoffreyowen.com/#geoff", "name": "Geoff Owen"}, "datePublished": "2026-12-07", "dateModified": "2026-12-07", "about": [{"@type": "Person", "name": "James W. Prescott"}], "citation": "Prescott, J. W. (1975). Body Pleasure and the Origins of Violence."}</script>
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="/" class="nav-logo"><span class="g">Geoff</span><span class="o">&nbsp;Owen</span></a>
+  <ul class="nav-links">
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#bap">The Framework</a></li>
+    <li><a href="/working-with-me">Work With Me</a></li>
+    <li><a href="/books">Books</a></li>
+    <li><a href="/organisations">Organisations</a></li>
+    <li class="has-dropdown">
+      <a href="/insights">Insights &amp; Media</a>
+      <div class="dropdown">
+        <a href="/insights">Insights</a>
+        <a href="/media">Media &amp; Press</a>
+      </div>
+    </li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+  <a href="/#contact" class="nav-cta">Free Consultation</a>
+<!-- HAMBURGER BUTTON -->
+<button class="hamburger" id="hamburger" aria-label="Open menu" onclick="toggleMenu()">
+  <span></span><span></span><span></span>
+</button>
+
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/">Home</a>
+  <a href="/working-with-me">Work With Me</a>
+  <a href="/insights">Insights</a>
+  <a href="/media">Media &amp; Press</a>
+  <a href="/books">Books</a>
+  <a href="/organisations">Organisations</a>
+  <a href="https://whyismychildsoangry.co.uk">Behind the Anger</a>
+  <a href="/guide">Free Guide</a>
+  <a href="/before-we-speak" class="mobile-cta">Book a Conversation</a>
+</div>
+
+
+<div class="ann-bar">
+  <span>Behind the Anger. A live evening, Thursday 12 November, 8pm UK.</span>
+  <a href="https://whyismychildsoangry.co.uk">Reserve your place &rarr;</a>
+</div>
+
+<div class="article-hero">
+  <span class="article-tag">The greatest damage isn&rsquo;t pain. It&rsquo;s the absence of pleasure.</span>
+  <h1>Consequences Don&rsquo;t Work. A Brain Scientist Showed Why, Fifty Years Ago.</h1>
+  <div class="divider"></div>
+</div>
+
+<div class="article-body">
+  <a href="/insights" class="back-link">&larr; All Insights</a>
+
+  <p>In the 1970s, a scientist at the US National Institutes of Health made a discovery that modern parenting has never caught up with. His name was James W. Prescott, and what he found was this. The greatest damage to a developing child isn&rsquo;t pain. It&rsquo;s the absence of pleasure.</p>
+
+  <p>He put it plainly: more damage comes from being deprived of pleasure than from physical pain itself. Sit with that for a moment, because it turns almost everything we&rsquo;ve been taught about children on its head.</p>
+
+  <h2 class="section-marker">What Prescott Saw</h2>
+
+  <p>Prescott studied young monkeys raised apart from their mothers. They could see, hear and smell other monkeys, but they could never touch or be touched. They grew up rocking back and forth for hours, as if trying to give themselves the touch and motion they&rsquo;d been denied. They recoiled from contact. A light touch could set off an explosion. Some harmed themselves. Some attacked animals far bigger than themselves, which no ordinary young monkey would ever do.</p>
+
+  <p>Then came the experiment that changed his thinking. Two monkeys were raised alone, each with a cloth substitute mother. One substitute stood still. The other swung and swayed. The monkey on the still mother grew up timid, withdrawn and rocking. The monkey on the moving mother grew up curious, bold and friendly. Movement made the difference. Before we are born, the one sense that is stimulated all day long is movement: the mother walking, bending, carrying. Then, in our culture, it stops.</p>
+
+  <p>When the brains of the deprived monkeys were measured, they showed electrical storms in the areas that govern emotion. The behaviour everyone was trying to manage had a biological root.</p>
+
+  <h2 class="section-marker">The Cultures That Carried Their Babies</h2>
+
+  <p>Prescott then looked at 49 human cultures, from records kept by anthropologists. One single question, whether infants were carried on their mother&rsquo;s body all day long, predicted whether a culture was peaceful or violent about eight times in ten.</p>
+
+  <p>I&rsquo;ll be honest with you, this didn&rsquo;t surprise me. It&rsquo;s exactly what my mentor, Jean Liedloff, saw living with the Yequana in the South American rainforest. Babies held, carried and part of everything, from the very beginning. Children who didn&rsquo;t need to be managed, because nothing they expected was missing.</p>
+
+  <h2 class="section-marker">Why Consequences Don&rsquo;t Work</h2>
+
+  <p>This is the part every parent needs to hear. Prescott found that pleasure and pain run through the same system in the body. When a child goes without the touch and closeness their biology expects, both sides of that system are affected. Light, gentle touch can start to feel unbearable. And pain stops registering the way it should.</p>
+
+  <p>Doctors told him about children who&rsquo;d been through this kind of deprivation. Their parents tried to control them by smacking them, and reported the same thing again and again: they don&rsquo;t seem to feel it.</p>
+
+  <p>So look at what we do. A child is shouting, hitting, refusing. And modern parenting reaches for a consequence: something taken away, a voice raised, a door closed. We add a little more pain and a little more separation, to a child whose biology is already short of connection. Of course it doesn&rsquo;t work. It isn&rsquo;t landing where we think it is.</p>
+
+  <div class="pull-quote">
+    <p>Pleasure isn&rsquo;t a reward. For a child, it&rsquo;s what their biology expects.</p>
+  </div>
+
+  <p>And think about <a href="/insights/the-folly-of-time-outs" style="color:var(--gold);">time out</a>, the naughty step, <a href="/insights/the-folly-of-sending-a-child-to-their-room" style="color:var(--gold);">being sent to your room</a>. In Prescott&rsquo;s terms, that&rsquo;s isolation. A small dose of exactly what did the damage, given as the cure.</p>
+
+  <h2 class="section-marker">They Have to Be Touched</h2>
+
+  <p>Prescott said something else that stopped me in my tracks. A child deprived of touch will get it one way or another. A gentle touch for pleasure, or a hard one for pain. But they have to be touched.</p>
+
+  <p>Think about the child who pushes and pushes until you finally react. The child who picks a fight with a brother or sister out of nowhere. The child who only seems to settle after the explosion. That isn&rsquo;t a child testing you. It&rsquo;s biology working overtime to get what it&rsquo;s missing, like the castaway on the island, waving and shouting at the ship on the horizon.</p>
+
+  <h2 class="section-marker">What This Means in Your Home</h2>
+
+  <p>None of this is about blame. If your child is angry, it isn&rsquo;t because you&rsquo;ve failed. Most of us were raised, and taught to raise our children, in a culture that separates from the very start: the cot in another room, the pram facing away, the screen, the reward chart, the time out. You&rsquo;ve done what you were told to do.</p>
+
+  <p>In my work, two of the <a href="/presence-signals" style="color:var(--gold);">nine presence signals</a> I look at with parents are exactly the two senses Prescott put at the centre: <a href="/presence-signals/touch-and-proximity" style="color:var(--gold);">touch and proximity</a>, and <a href="/presence-signals/movement" style="color:var(--gold);">movement</a>. How near you are. How you move around your child, and with them. Whether your child gets to be part of what you&rsquo;re doing, or is managed from across the room.</p>
+
+  <p>When those signals are settled, the child&rsquo;s biology no longer has to fight to get what it needs. And the behaviour you&rsquo;ve been trying to manage starts to settle too. Not because the child has been made to behave, but because what they were fighting for is there.</p>
+
+  <p>Pleasure isn&rsquo;t a reward. Joy isn&rsquo;t a treat to be earned with good behaviour. For a child, it&rsquo;s what their biology expects. And when it&rsquo;s there, they don&rsquo;t need to fight you for it.</p>
+
+  <p>Parents often reach this piece with a more urgent question. I answer it here: <a href="https://whyismychildsoangry.co.uk/why-arent-consequences-working" style="color:var(--gold);">Why aren&rsquo;t consequences working?</a> You might also read <a href="/insights/the-folly-of-consequences" style="color:var(--gold);">The Folly of Consequences</a>.</p>
+
+  <div class="article-cta">
+    <h2>If your child&rsquo;s anger feels like it&rsquo;s running the house.</h2>
+    <p>Book a free conversation with me. We&rsquo;ll look at what your child&rsquo;s behaviour is signalling, and what might be missing.</p>
+    <a href="https://link.revrepeat.com/widget/booking/m9835JXnHqZuAUCdmMOu" class="btn">Book a Conversation</a>
+  </div>
+</div>
+
+<footer>
+  <span class="footer-logo">Geoff Owen</span>
+  <p>Founder, Biologically Aligned Parenting</p>
+  <p class="footer-tagline">Problem behaviour is not the real problem.</p>
+  <p><a href="mailto:geoff@geoffreyowen.com" style="color:var(--gold);">geoff@geoffreyowen.com</a></p>
+  <p style="margin-top:0.5rem;"><a href="https://www.linkedin.com/in/geoffowen1/" target="_blank">LinkedIn</a></p>
+  <p class="copyright">&copy; 2026 Geoff Owen. All rights reserved.</p>
+</footer>
+
+<script>
+document.querySelectorAll('.has-dropdown > a').forEach(function(t) {
+  t.addEventListener('click', function(e) {
+    e.preventDefault();
+    var d = this.parentElement.querySelector('.dropdown');
+    var open = d.classList.contains('open');
+    document.querySelectorAll('.dropdown.open').forEach(function(x) { x.classList.remove('open'); });
+    if (!open) d.classList.add('open');
+  });
+});
+document.addEventListener('click', function(e) {
+  if (!e.target.closest('.has-dropdown')) {
+    document.querySelectorAll('.dropdown.open').forEach(function(d) { d.classList.remove('open'); });
+  }
+});
+</script>
+
+<script>
+function toggleMenu() {
+  var h = document.getElementById('hamburger');
+  var m = document.getElementById('mobileMenu');
+  h.classList.toggle('open');
+  m.classList.toggle('open');
+  document.body.style.overflow = m.classList.contains('open') ? 'hidden' : '';
+}
+document.addEventListener('click', function(e) {
+  var h = document.getElementById('hamburger');
+  var m = document.getElementById('mobileMenu');
+  if (m && m.classList.contains('open') && !m.contains(e.target) && !h.contains(e.target)) {
+    h.classList.remove('open');
+    m.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+});
+</script>
+
+</body>
+</html>
