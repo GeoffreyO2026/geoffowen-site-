@@ -146,6 +146,11 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://geoffreyowen.com/insights/what-rene-spitz-saw-in-the-nursery/</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://geoffreyowen.com/insights/why-consequences-dont-work/</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
